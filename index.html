@@ -1,21 +1,22 @@
 <!DOCTYPE html>
-<!DOCTYPE html>
-
 <html lang="en-NZ">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>OnePage Local NZ | High-Speed One-Page Websites for Auckland Businesses</title>
-<meta content="Clean, high-speed static one-page websites engineered for Auckland local businesses, coaches, and tradies. Fixed one-off NZD pricing with $0 monthly hosting lock-in." name="description"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
-<style>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>OnePage Local NZ | Fast One-Page Websites for Auckland Businesses</title>
+  <meta content="Fast, mobile-ready one-page websites built for Auckland local businesses, coaches, and tradies. Fixed one-off NZD pricing with $0 monthly hosting fees." name="description"/>
+  <link rel="icon" type="image/png" href="logo2.png"/>
+  <link rel="apple-touch-icon" href="logo2.png"/>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet"/>
+  <style>
     :root {
       --bg: #070b14;
       --bg-elevated: #0c1322;
       --surface: #111a2e;
       --surface-alt: #16223b;
+      --logo-bg: #0b111e;
       --ink: #f8fafc;
       --ink-soft: #94a3b8;
       --ink-muted: #64748b;
@@ -43,86 +44,7 @@
     button, input, select, textarea { font-family: inherit; }
     .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 
-    /* Developer Preview & Export Bar (Automatically removed in exported index.html) */
-    .owner-bar {
-      background: #020617;
-      border-bottom: 1px solid rgba(34, 211, 238, 0.35);
-      padding: 10px 16px;
-      position: relative;
-      z-index: 60;
-    }
-    .owner-bar.is-hidden { display: none; }
-    .owner-bar-inner {
-      max-width: 1140px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-    .owner-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      font-size: 12px;
-      color: #cbd5e1;
-    }
-    .owner-tag {
-      background: rgba(16, 185, 129, 0.16);
-      color: #34d399;
-      border: 1px solid rgba(52, 211, 153, 0.38);
-      padding: 3px 8px;
-      border-radius: 6px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-    }
-    .owner-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-    }
-    .owner-btn {
-      background: #1e293b;
-      color: #e2e8f0;
-      border: 1px solid #334155;
-      padding: 6px 12px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.16s ease;
-    }
-    .owner-btn:hover { border-color: var(--cyan-bright); color: #ffffff; }
-    .owner-btn-primary {
-      background: linear-gradient(135deg, var(--cyan), var(--emerald));
-      border: none;
-      color: #020617;
-      font-weight: 800;
-    }
-    .owner-btn-primary:hover { filter: brightness(1.08); color: #020617; }
-    .floating-restore {
-      position: fixed;
-      bottom: 16px;
-      right: 16px;
-      z-index: 70;
-      background: #0f172a;
-      color: var(--cyan-bright);
-      border: 1px solid rgba(34, 211, 238, 0.45);
-      border-radius: 999px;
-      padding: 8px 14px;
-      font-size: 12px;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: var(--shadow-lg);
-      display: none;
-    }
-    .floating-restore.is-visible { display: inline-flex; align-items: center; gap: 6px; }
-
-    /* Container & Sticky Tech Header */
+    /* Container & Sticky Header */
     .container {
       max-width: 1140px;
       margin: 0 auto;
@@ -132,7 +54,7 @@
       position: sticky;
       top: 0;
       z-index: 45;
-      background: rgba(7, 11, 20, 0.86);
+      background: rgba(7, 11, 20, 0.88);
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--line);
     }
@@ -153,19 +75,14 @@
       white-space: nowrap;
       flex-shrink: 0;
     }
-    .logo-mark {
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      background: linear-gradient(135deg, var(--cyan), var(--emerald));
-      color: #020617;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12.5px;
-      font-weight: 800;
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      object-fit: cover;
       flex-shrink: 0;
-      box-shadow: 0 0 18px rgba(6, 182, 212, 0.35);
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      box-shadow: 0 0 16px rgba(6, 182, 212, 0.25);
     }
     .nav-links {
       display: flex;
@@ -195,10 +112,10 @@
       border-color: var(--cyan);
     }
 
-    /* Hero Section with Subtle Engineering Grid */
+    /* Hero */
     .hero {
       position: relative;
-      padding: 72px 0 64px;
+      padding: 68px 0 60px;
       border-bottom: 1px solid var(--line);
       background-image:
         radial-gradient(circle at 80% 12%, rgba(6, 182, 212, 0.16), transparent 42%),
@@ -224,7 +141,7 @@
       border-radius: 999px;
       font-size: 12px;
       font-weight: 600;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
     .status-dot {
       width: 7px;
@@ -238,7 +155,7 @@
       line-height: 1.12;
       letter-spacing: -0.03em;
       font-weight: 800;
-      margin-bottom: 18px;
+      margin-bottom: 16px;
     }
     .text-gradient {
       background: linear-gradient(95deg, #ffffff 0%, #67e8f9 55%, #34d399 100%);
@@ -249,14 +166,14 @@
     .hero-lead {
       font-size: 16.5px;
       color: var(--ink-soft);
-      margin-bottom: 28px;
-      max-width: 560px;
+      margin-bottom: 26px;
+      max-width: 540px;
     }
     .btn-row {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 28px;
+      margin-bottom: 26px;
     }
     .btn-primary {
       display: inline-flex;
@@ -309,7 +226,7 @@
       flex-shrink: 0;
     }
 
-    /* Hero Tech Spec Card */
+    /* Hero Offer Card */
     .hero-card {
       background: linear-gradient(180deg, rgba(22, 34, 59, 0.9) 0%, rgba(17, 26, 46, 0.95) 100%);
       border: 1px solid var(--line-strong);
@@ -368,12 +285,12 @@
       border: 1px solid var(--line);
       border-radius: 10px;
       padding: 11px 13px;
-      font-size: 12px;
+      font-size: 12.5px;
       color: var(--ink-soft);
     }
 
     /* Sections */
-    .section { padding: 72px 0; }
+    .section { padding: 68px 0; }
     .section-alt {
       background: var(--bg-elevated);
       border-top: 1px solid var(--line);
@@ -385,7 +302,7 @@
       justify-content: space-between;
       align-items: flex-end;
       gap: 16px;
-      margin-bottom: 36px;
+      margin-bottom: 34px;
     }
     .section-kicker {
       font-size: 12px;
@@ -404,10 +321,10 @@
     .section-sub {
       color: var(--ink-soft);
       font-size: 15px;
-      max-width: 620px;
+      max-width: 600px;
     }
 
-    /* Portfolio Live Scaled Top-Fold Iframe Cards */
+    /* Portfolio Live Iframe Cards */
     .view-toggle {
       display: inline-flex;
       background: var(--surface);
@@ -516,7 +433,6 @@
     .portfolio-grid.mobile-mode .shot-frame {
       aspect-ratio: 390 / 620;
     }
-    /* Architectural dark fallback behind iframe while loading or offline */
     .shot-backdrop {
       position: absolute;
       inset: 0;
@@ -553,7 +469,6 @@
       font-size: 10px;
       color: #6ee7b7;
     }
-    /* Scaled Top-Fold Locked Live Iframe */
     .live-iframe {
       position: absolute;
       top: 0;
@@ -568,7 +483,6 @@
       overflow: hidden;
       background: transparent;
     }
-    /* Transparent click-to-open shield: prevents mobile scroll traps inside iframe */
     .shot-click-shield {
       position: absolute;
       inset: 0;
@@ -654,15 +568,15 @@
       border-color: var(--cyan);
     }
 
-    /* Client Testimonial & Case Study Spotlight */
+    /* Streamlined Client Feedback Spotlight */
     .spotlight-box {
       background: linear-gradient(135deg, #0f172a 0%, #131f38 100%);
       border: 1px solid var(--line-strong);
       border-radius: 18px;
-      padding: 34px;
+      padding: 32px;
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 32px;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 28px;
       align-items: center;
       box-shadow: var(--shadow-lg);
     }
@@ -679,7 +593,7 @@
       letter-spacing: 0.06em;
       padding: 4px 10px;
       border-radius: 6px;
-      margin-bottom: 14px;
+      margin-bottom: 12px;
     }
     .stars-row {
       color: #fbbf24;
@@ -688,50 +602,41 @@
       margin-bottom: 10px;
     }
     .quote-display {
-      font-size: 16.5px;
+      font-size: 16px;
       line-height: 1.65;
       color: #f1f5f9;
       background: rgba(2, 6, 23, 0.5);
       border-left: 3px solid var(--cyan-bright);
-      padding: 18px 20px;
+      padding: 16px 20px;
       border-radius: 0 10px 10px 0;
-      margin-bottom: 18px;
-    }
-    .quote-author {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      margin-bottom: 16px;
     }
     .author-meta strong { display: block; font-size: 15.5px; color: #ffffff; }
     .author-meta span { font-size: 13px; color: var(--ink-soft); }
-    .spotlight-stats {
+    .spotlight-metrics {
       background: rgba(7, 11, 20, 0.72);
       border: 1px solid var(--line);
       border-radius: 14px;
-      padding: 22px;
-    }
-    .spotlight-stats h3 {
-      font-size: 13.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--cyan-bright);
-      margin-bottom: 14px;
-    }
-    .spotlight-stats ul {
-      list-style: none;
+      padding: 20px;
       display: grid;
-      gap: 10px;
-      font-size: 13.5px;
-      color: #cbd5e1;
-      margin-bottom: 16px;
+      gap: 12px;
     }
-    .spotlight-stats li {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
+    .metric-item {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 10px;
+    }
+    .metric-item:last-of-type {
+      border-bottom: none;
+      padding-bottom: 4px;
+    }
+    .metric-item strong {
+      display: block;
+      font-size: 14px;
+      color: #ffffff;
+    }
+    .metric-item span {
+      font-size: 12.5px;
+      color: var(--ink-soft);
     }
     .spotlight-link {
       display: inline-flex;
@@ -748,13 +653,13 @@
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 20px;
-      margin-bottom: 32px;
+      margin-bottom: 28px;
     }
     .step-card {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      padding: 22px;
+      padding: 20px;
     }
     .step-num {
       display: inline-block;
@@ -765,9 +670,9 @@
       font-size: 12px;
       padding: 3px 9px;
       border-radius: 6px;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
-    .step-card h3 { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
+    .step-card h3 { font-size: 16px; font-weight: 800; margin-bottom: 5px; }
     .step-card p { font-size: 13.5px; color: var(--ink-soft); }
 
     .pricing-grid {
@@ -779,11 +684,11 @@
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 18px;
-      padding: 28px;
+      padding: 26px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 22px;
+      gap: 20px;
     }
     .price-card.featured {
       border: 1.5px solid var(--cyan);
@@ -795,7 +700,7 @@
       gap: 10px;
       font-size: 13.5px;
       color: #cbd5e1;
-      margin-top: 16px;
+      margin-top: 14px;
     }
     .price-list li {
       display: flex;
@@ -864,7 +769,7 @@
     }
     .faq-item.open .faq-panel { display: block; padding-top: 14px; }
 
-    /* Contact Form */
+    /* Contact & Brand Lockup */
     .contact-grid {
       display: grid;
       grid-template-columns: 0.88fr 1.12fr;
@@ -872,12 +777,20 @@
       align-items: start;
     }
     .local-card {
-      background: var(--surface);
+      background: var(--logo-bg);
       border: 1px solid var(--line-strong);
       border-radius: 16px;
       padding: 26px;
     }
-    .local-card h3 { font-size: 19px; font-weight: 800; margin-bottom: 10px; }
+    .brand-banner-logo {
+      height: 58px;
+      width: auto;
+      max-width: 100%;
+      display: block;
+      border-radius: 8px;
+      margin-bottom: 14px;
+    }
+    .local-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
     .local-card p { font-size: 14px; color: var(--ink-soft); margin-bottom: 18px; }
     .contact-methods {
       display: grid;
@@ -934,25 +847,13 @@
       box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.15);
     }
     .hp-hidden { display: none !important; }
-    .form-status {
-      display: none;
-      margin-top: 14px;
-      padding: 12px 14px;
-      border-radius: 9px;
-      background: rgba(16, 185, 129, 0.14);
-      border: 1px solid rgba(52, 211, 153, 0.4);
-      color: #6ee7b7;
-      font-size: 13.5px;
-      font-weight: 600;
-    }
-    .form-status.visible { display: block; }
 
-    /* Footer */
+    /* Footer with Horizontal Brand Logo */
     .site-footer {
-      background: #04070d;
+      background: var(--logo-bg);
       border-top: 1px solid var(--line);
       color: var(--ink-muted);
-      padding: 34px 0;
+      padding: 32px 0;
       font-size: 13px;
     }
     .footer-row {
@@ -960,58 +861,23 @@
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 14px;
+      gap: 16px;
     }
-    .footer-brand { color: #f8fafc; font-weight: 800; font-size: 15px; margin-bottom: 3px; }
-
-    /* Quote Edit Modal & Toast (Preview Only) */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(2, 6, 23, 0.78);
-      z-index: 80;
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal-box {
-      background: var(--surface);
-      border: 1px solid var(--line-strong);
-      border-radius: 16px;
-      max-width: 520px;
-      width: 100%;
-      padding: 24px;
-      box-shadow: var(--shadow-lg);
-    }
-    .modal-box h3 { font-size: 18px; font-weight: 800; margin-bottom: 6px; }
-    .modal-box p { font-size: 13px; color: var(--ink-soft); margin-bottom: 14px; }
-    .modal-actions {
+    .footer-left {
       display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-      margin-top: 14px;
+      flex-direction: column;
+      gap: 6px;
     }
-    .toast {
-      position: fixed;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: #065f46;
-      border: 1px solid #34d399;
-      color: #ffffff;
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 700;
-      z-index: 90;
-      box-shadow: var(--shadow-lg);
-      display: none;
+    .footer-logo {
+      height: 48px;
+      width: auto;
+      max-width: 220px;
+      object-fit: contain;
+      object-position: left center;
+      display: block;
     }
-    .toast.show { display: block; }
 
-    /* Mobile Responsive Refinements */
+    /* Mobile Responsive */
     @media (max-width: 900px) {
       .hero-grid, .portfolio-grid, .spotlight-box, .pricing-grid, .steps-grid, .contact-grid {
         grid-template-columns: 1fr;
@@ -1025,691 +891,576 @@
       .container { padding: 0 16px; }
       .nav-row { height: 58px; }
       .logo-wrap { font-size: 15px; gap: 8px; }
-      .logo-mark { width: 28px; height: 28px; font-size: 11px; }
+      .logo-icon { width: 30px; height: 30px; border-radius: 7px; }
       .nav-cta { padding: 7px 11px; font-size: 12px; }
+      .brand-banner-logo { height: 48px; }
+      .footer-logo { height: 42px; }
     }
   </style>
 </head>
 <body>
-<!-- DEVELOPER PREVIEW & CLEAN EXPORT BAR (Removed automatically when downloading index.html) -->
 
-
-<!-- STICKY HEADER -->
+<!-- STICKY HEADER (Uses logo2.png) -->
 <header class="site-header">
-<div class="container nav-row">
-<a class="logo-wrap" href="#top">
-<span class="logo-mark mono">OP</span>
-<span>OnePage Local NZ</span>
-</a>
-<nav aria-label="Primary" class="nav-links">
-<a href="#work">Live Work</a>
-<a href="#testimonial">Client Feedback</a>
-<a href="#pricing">Pricing</a>
-<a href="#faq">FAQ</a>
-</nav>
-<a class="nav-cta" href="#contact">Free Preview</a>
-</div>
+  <div class="container nav-row">
+    <a class="logo-wrap" href="#top">
+      <img alt="OnePage Local NZ" class="logo-icon" src="logo2.png"/>
+      <span>OnePage Local NZ</span>
+    </a>
+    <nav aria-label="Primary" class="nav-links">
+      <a href="#work">Live Work</a>
+      <a href="#testimonial">Reviews</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="nav-cta" href="#contact">Free Preview</a>
+  </div>
 </header>
-<!-- HERO -->
+
 <main id="top">
-<section class="hero">
-<div class="container hero-grid">
-<div>
-<div class="eyebrow mono">
-<span class="status-dot"></span>
-<span>MOUNT WELLINGTON, AUCKLAND // STATIC WEB ENGINEERING</span>
-</div>
-<h1>High-Speed One-Page Websites for <span class="text-gradient">Auckland Local Businesses.</span></h1>
-<p class="hero-lead">
-            Convert local Google searches into direct calls and enquiries without agency retainers or ongoing monthly platform subscriptions. Clean, instant-loading sites built locally by Louis Lan.
-          </p>
-<div class="btn-row">
-<a class="btn-primary" href="#work">Inspect Live Builds ↓</a>
-<a class="btn-secondary" href="#pricing">Fixed NZD Pricing</a>
-</div>
-<div class="spec-strip mono">
-<span>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              $0/mo Hosting Lock-In
-            </span>
-<span>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              100% Client-Owned .co.nz
-            </span>
-<span>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              Sub-Second Mobile Load
-            </span>
-</div>
-</div>
-<aside aria-label="One-off setup specification" class="hero-card">
-<div class="hero-card-top">
-<div>
-<div class="mono" style="font-size:11.5px;font-weight:700;color:var(--cyan-bright);text-transform:uppercase;">One-Off Complete Build</div>
-<div class="price-callout">NZ$199 <span class="price-strike">NZ$299</span></div>
-</div>
-<span class="badge-slot mono">FIRST 3 LOCAL SLOTS</span>
-</div>
-<ul class="hero-checklist">
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span>Custom responsive one-page HTML architecture (services, clear price guide, hours &amp; coverage area)</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span>Tap-to-call mobile actions &amp; spam-protected direct email enquiry form</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span>2 structured revision rounds included prior to payment</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span>Safe external DNS pointing to your <strong>.co.nz</strong> domain + Google Business Profile integration</span>
-</li>
-</ul>
-<div class="hero-note">
-<strong style="color:#f8fafc;">Preview-first workflow:</strong> Review your live layout on your phone first. You only pay once you are ready to connect your domain and launch.
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow mono">
+          <span class="status-dot"></span>
+          <span>MOUNT WELLINGTON, AUCKLAND // FAST MOBILE WEBSITES</span>
+        </div>
+        <h1>High-Speed One-Page Websites for <span class="text-gradient">Auckland Local Businesses.</span></h1>
+        <p class="hero-lead">
+          Turn local Google searches into direct phone calls and enquiries — with zero agency retainers or monthly subscription fees. Built locally by Louis Lan.
+        </p>
+        <div class="btn-row">
+          <a class="btn-primary" href="#work">See Live Websites ↓</a>
+          <a class="btn-secondary" href="#pricing">View Fixed Pricing</a>
+        </div>
+        <div class="spec-strip mono">
+          <span>
+            <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            $0/mo Hosting Fees
+          </span>
+          <span>
+            <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            100% Client-Owned .co.nz
+          </span>
+          <span>
+            <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            Instant Mobile Load
+          </span>
+        </div>
+      </div>
+
+      <aside aria-label="Early-bird offer summary" class="hero-card">
+        <div class="hero-card-top">
+          <div>
+            <div class="mono" style="font-size:11.5px;font-weight:700;color:var(--cyan-bright);text-transform:uppercase;">One-Off Complete Build</div>
+            <div class="price-callout">NZ$199 <span class="price-strike">NZ$299</span></div>
           </div>
-</aside>
-</div>
-</section>
-<!-- LIVE PORTFOLIO WITH TOP-FOLD LOCKED SCALED IFRAMES -->
-<section class="section" id="work">
-<div class="container">
-<div class="section-head">
-<div>
-<div class="section-kicker mono">Live Synced Portfolio</div>
-<h2 class="section-title">Live Websites Operating in Auckland</h2>
-<p class="section-sub">Real-time top-fold previews rendered directly from each live site. Toggle Desktop or Mobile viewport to inspect responsive layouts, or click any frame to open the full site.</p>
-</div>
-<div aria-label="Viewport mode" class="view-toggle" role="group">
-<button class="view-btn active" data-view="desktop" type="button">Desktop Viewport</button>
-<button class="view-btn" data-view="mobile" type="button">Mobile Viewport</button>
-</div>
-</div>
-<div class="portfolio-grid" id="portfolio-grid">
-<!-- Card 1: Deepak Kalra -->
-<article class="work-card">
-<div class="mockup-stage">
-<div class="browser-window">
-<div class="browser-chrome">
-<div class="chrome-dots"><i style="background:#ef4444"></i><i style="background:#f59e0b"></i><i style="background:#10b981"></i></div>
-<div class="chrome-url mono">deepakkalraa.com</div>
-<span class="live-dot" title="Live synced embed"></span>
-</div>
-<div class="shot-frame">
-<div aria-hidden="true" class="shot-backdrop">
-<div>
-<div class="backdrop-kicker mono">CityFitness Personal Trainer</div>
-<div class="backdrop-title">RELENTLESS TRAINING TEAM — Deepak Kalra</div>
-<div class="backdrop-sub">18+ Years Exp • 500+ Clients • Structured Coaching Tiers</div>
-</div>
-<div class="backdrop-foot mono">● Rendering live preview from deepakkalraa.com...</div>
-</div>
-<iframe class="live-iframe" loading="lazy" scrolling="no" src="https://www.deepakkalraa.com/" tabindex="-1" title="Deepak Kalra Relentless Training Team Live Top-Fold Preview"></iframe>
-<a aria-label="Open deepakkalraa.com in a new tab" class="shot-click-shield" href="https://www.deepakkalraa.com/" rel="noopener noreferrer" target="_blank">
-<span class="live-pill mono">LIVE PREVIEW ↗</span>
-</a>
-</div>
-</div>
-</div>
-<div class="work-body">
-<div>
-<div class="work-cat mono">Fitness &amp; Coaching // Client Site</div>
-<h3 class="work-title">Deepak Kalra Fitness</h3>
-<p class="work-desc">Performance coaching hub built with clear session &amp; prep pricing tiers, a 50-client transformation showcase, direct lead capture, and automated GA4 traffic reports.</p>
-<div class="work-features">
-<span class="work-tag mono">Tiered Pricing</span>
-<span class="work-tag mono">50-Slide Gallery</span>
-<span class="work-tag mono">Netlify Forms + GA4</span>
-</div>
-</div>
-<a class="work-link" href="https://www.deepakkalraa.com/" rel="noopener noreferrer" target="_blank">
-<span>Visit deepakkalraa.com</span>
-<span class="mono">↗</span>
-</a>
-</div>
-</article>
-<!-- Card 2: Rainbow Clay Art -->
-<article class="work-card">
-<div class="mockup-stage">
-<div class="browser-window">
-<div class="browser-chrome">
-<div class="chrome-dots"><i style="background:#ef4444"></i><i style="background:#f59e0b"></i><i style="background:#10b981"></i></div>
-<div class="chrome-url mono">rainbowclayart.com</div>
-<span class="live-dot" title="Live synced embed"></span>
-</div>
-<div class="shot-frame">
-<div aria-hidden="true" class="shot-backdrop">
-<div>
-<div class="backdrop-kicker mono">5.0★ Google Rated // Auckland</div>
-<div class="backdrop-title">Rainbow Clay Art — Mobile Workshops</div>
-<div class="backdrop-sub">Schools • Kids Parties • Seniors • Corporate Teams</div>
-</div>
-<div class="backdrop-foot mono">● Rendering live preview from rainbowclayart.com...</div>
-</div>
-<iframe class="live-iframe" loading="lazy" scrolling="no" src="https://www.rainbowclayart.com/" tabindex="-1" title="Rainbow Clay Art Live Top-Fold Preview"></iframe>
-<a aria-label="Open rainbowclayart.com in a new tab" class="shot-click-shield" href="https://www.rainbowclayart.com/" rel="noopener noreferrer" target="_blank">
-<span class="live-pill mono">LIVE PREVIEW ↗</span>
-</a>
-</div>
-</div>
-</div>
-<div class="work-body">
-<div>
-<div class="work-cat mono">B2B &amp; Community Service // Multi-Segment</div>
-<h3 class="work-title">Rainbow Clay Art</h3>
-<p class="work-desc">Multi-audience booking site routing schools, corporate event planners, retirement villages, and parents to dedicated package breakdowns and instant enquiries.</p>
-<div class="work-features">
-<span class="work-tag mono">5 Audience Routes</span>
-<span class="work-tag mono">FAQ Accordion</span>
-<span class="work-tag mono">Honeypot Form</span>
-</div>
-</div>
-<a class="work-link" href="https://www.rainbowclayart.com/" rel="noopener noreferrer" target="_blank">
-<span>Visit rainbowclayart.com</span>
-<span class="mono">↗</span>
-</a>
-</div>
-</article>
-<!-- Card 3: The Fretboard Studio -->
-<article class="work-card">
-<div class="mockup-stage">
-<div class="browser-window">
-<div class="browser-chrome">
-<div class="chrome-dots"><i style="background:#ef4444"></i><i style="background:#f59e0b"></i><i style="background:#10b981"></i></div>
-<div class="chrome-url mono">thefretboardstudio.co.nz</div>
-<span class="live-dot" title="Live synced embed"></span>
-</div>
-<div class="shot-frame">
-<div aria-hidden="true" class="shot-backdrop">
-<div>
-<div class="backdrop-kicker mono">Mt Wellington // .co.nz Custom Domain</div>
-<div class="backdrop-title">The Fretboard Studio — Guitar &amp; Setups</div>
-<div class="backdrop-sub">16 Sessions • 80+ Learners • Transparent Lesson Rates</div>
-</div>
-<div class="backdrop-foot mono">● Rendering live preview from thefretboardstudio.co.nz...</div>
-</div>
-<iframe class="live-iframe" loading="lazy" scrolling="no" src="https://www.thefretboardstudio.co.nz/" tabindex="-1" title="The Fretboard Studio Live Top-Fold Preview"></iframe>
-<a aria-label="Open thefretboardstudio.co.nz in a new tab" class="shot-click-shield" href="https://www.thefretboardstudio.co.nz/" rel="noopener noreferrer" target="_blank">
-<span class="live-pill mono">LIVE PREVIEW ↗</span>
-</a>
-</div>
-</div>
-</div>
-<div class="work-body">
-<div>
-<div class="work-cat mono">Local Studio &amp; Workshop // .co.nz</div>
-<h3 class="work-title">The Fretboard Studio</h3>
-<p class="work-desc">Clean Auckland studio site hosted on a custom .co.nz domain with upfront lesson &amp; setup rates, event lightbox gallery, and one-tap WhatsApp booking.</p>
-<div class="work-features">
-<span class="work-tag mono">.co.nz DNS</span>
-<span class="work-tag mono">Transparent Rates</span>
-<span class="work-tag mono">WhatsApp + Form</span>
-</div>
-</div>
-<a class="work-link" href="https://www.thefretboardstudio.co.nz/" rel="noopener noreferrer" target="_blank">
-<span>Visit thefretboardstudio.co.nz</span>
-<span class="mono">↗</span>
-</a>
-</div>
-</article>
-</div>
-</div>
-</section>
-<!-- CLIENT FEEDBACK & IMPACT SPOTLIGHT (DEEPAK KALRA) -->
-<section class="section section-alt" id="testimonial">
-<div class="container">
-<div class="spotlight-box">
-<div>
-<span class="spotlight-badge mono">Verified Client Feedback // Auckland</span>
-<div aria-label="5 out of 5 stars" class="stars-row">★★★★★</div>
-<blockquote class="quote-display" id="testimonial-quote-box">
-              “Having all my coaching packages, clear pricing tiers, and client results laid out on one fast website has saved me hours of back-and-forth messaging with new enquiries. My online visibility has stepped up noticeably, and prospective clients now get in touch already knowing which program fits their goals.”
-            </blockquote>
-<div class="quote-author">
-<div class="author-meta">
-<strong>Deepak Kalra</strong>
-<span>Personal Trainer at CityFitness • Relentless Training Team (<a href="https://www.deepakkalraa.com/" rel="noopener noreferrer" style="color:var(--cyan-bright);" target="_blank">deepakkalraa.com</a>)</span>
-</div>
+          <span class="badge-slot mono">FIRST 3 LOCAL SLOTS</span>
+        </div>
+        <ul class="hero-checklist">
+          <li>
+            <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Services, clear price guide, opening hours &amp; Auckland suburb coverage</span>
+          </li>
+          <li>
+            <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Tap-to-call mobile buttons &amp; spam-protected email enquiry form</span>
+          </li>
+          <li>
+            <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>2 revision rounds included before you pay</span>
+          </li>
+          <li>
+            <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+            <span>Safe connection to your <strong>.co.nz</strong> domain + Google Maps profile</span>
+          </li>
+        </ul>
+        <div class="hero-note">
+          <strong style="color:#f8fafc;">Preview-first guarantee:</strong> Check your live layout on your phone first. Pay only when you’re happy to launch.
+        </div>
+      </aside>
+    </div>
+  </section>
 
-</div>
-</div>
-<div class="spotlight-stats">
-<h3 class="mono">Key Outcomes Delivered</h3>
-<ul>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span><strong>Less Admin Back-and-Forth:</strong> Prospects compare session rates, 8-week commitments &amp; prep packages before enquiring.</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span><strong>Stronger Search &amp; Social Visibility:</strong> Dedicated custom domain replaces scattered social bio links.</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span><strong>Qualified Lead Capture:</strong> Pre-filtered application form routed straight to email with GA4 analytics.</span>
-</li>
-</ul>
-<a class="spotlight-link mono" href="https://www.deepakkalraa.com/" rel="noopener noreferrer" target="_blank">
-              View Live Client Site ↗
+  <!-- LIVE PORTFOLIO -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker mono">Live Auckland Portfolio</div>
+          <h2 class="section-title">Live Websites Operating in Auckland</h2>
+          <p class="section-sub">Switch between Desktop and Mobile views below, or click any preview to inspect the live website.</p>
+        </div>
+        <div aria-label="Viewport mode" class="view-toggle" role="group">
+          <button class="view-btn active" data-view="desktop" type="button">Desktop View</button>
+          <button class="view-btn" data-view="mobile" type="button">Mobile View</button>
+        </div>
+      </div>
+
+      <div class="portfolio-grid" id="portfolio-grid">
+        <!-- Card 1: Deepak Kalra -->
+        <article class="work-card">
+          <div class="mockup-stage">
+            <div class="browser-window">
+              <div class="browser-chrome">
+                <div class="chrome-dots"><i style="background:#ef4444"></i><i style="background:#f59e0b"></i><i style="background:#10b981"></i></div>
+                <div class="chrome-url mono">deepakkalraa.com</div>
+                <span class="live-dot" title="Live website"></span>
+              </div>
+              <div class="shot-frame">
+                <div aria-hidden="true" class="shot-backdrop">
+                  <div>
+                    <div class="backdrop-kicker mono">CityFitness Personal Trainer</div>
+                    <div class="backdrop-title">RELENTLESS TRAINING TEAM — Deepak Kalra</div>
+                    <div class="backdrop-sub">18+ Years Exp • 500+ Clients • Coaching Tiers</div>
+                  </div>
+                  <div class="backdrop-foot mono">● Loading deepakkalraa.com...</div>
+                </div>
+                <iframe class="live-iframe" loading="lazy" scrolling="no" src="https://www.deepakkalraa.com/" tabindex="-1" title="Deepak Kalra Live Preview"></iframe>
+                <a aria-label="Open deepakkalraa.com in a new tab" class="shot-click-shield" href="https://www.deepakkalraa.com/" rel="noopener noreferrer" target="_blank">
+                  <span class="live-pill mono">OPEN SITE ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="work-body">
+            <div>
+              <div class="work-cat mono">Fitness &amp; Coaching</div>
+              <h3 class="work-title">Deepak Kalra Fitness</h3>
+              <p class="work-desc">Coaching hub featuring upfront session &amp; prep rates, client transformation gallery, and direct enquiry capture.</p>
+              <div class="work-features">
+                <span class="work-tag mono">Clear Price Tiers</span>
+                <span class="work-tag mono">Results Gallery</span>
+                <span class="work-tag mono">Direct Enquiry Form</span>
+              </div>
+            </div>
+            <a class="work-link" href="https://www.deepakkalraa.com/" rel="noopener noreferrer" target="_blank">
+              <span>Visit deepakkalraa.com</span>
+              <span class="mono">↗</span>
             </a>
-</div>
-</div>
-</div>
-</section>
-<!-- STRAIGHTFORWARD PRICING & WORKFLOW -->
-<section class="section" id="pricing">
-<div class="container">
-<div class="section-head">
-<div>
-<div class="section-kicker mono">Transparent Architecture &amp; Rates</div>
-<h2 class="section-title">Fixed One-Off Build. Zero Monthly Lock-In.</h2>
-<p class="section-sub">Engineered specifically for local service businesses that need clear pricing, credible proof, and fast lead capture. Not GST registered (no extra 15% added).</p>
-</div>
-</div>
-<div class="steps-grid">
-<div class="step-card">
-<span class="step-num mono">STEP 01</span>
-<h3>Preview Before Paying</h3>
-<p>Review a tailored one-page layout built around your real services and suburb coverage before committing a cent.</p>
-</div>
-<div class="step-card">
-<span class="step-num mono">STEP 02</span>
-<h3>2 Revision Rounds</h3>
-<p>Send your confirmed price guide, hours, and photos. Everything is refined across mobile and desktop until approved.</p>
-</div>
-<div class="step-card">
-<span class="step-num mono">STEP 03</span>
-<h3>Safe .co.nz DNS Launch</h3>
-<p>You register and own your .co.nz domain (~NZ$35–$45/yr) while I point the web records without disrupting your email.</p>
-</div>
-</div>
-<div class="pricing-grid">
-<div class="price-card featured">
-<div>
-<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
-<span class="mono" style="font-size:12px;font-weight:700;color:var(--cyan-bright);text-transform:uppercase;">Complete One-Page Build</span>
-<span class="badge-slot mono">SAVE NZ$100 • FIRST 3 SLOTS</span>
-</div>
-<div class="price-callout">NZ$199 <span class="price-strike">NZ$299</span> <span style="font-size:14px;font-weight:500;color:var(--ink-soft);">one-off</span></div>
-<p style="font-size:13.5px;color:var(--ink-soft);margin-top:8px;">Early-bird rate for our next 3 local business launches (standard rate NZ$299 one-off).</p>
-<ul class="price-list">
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span>Custom mobile, tablet &amp; desktop single-page static HTML build</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span>Structured service &amp; price tiers, hours, suburb coverage &amp; review highlights</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span>Tap-to-call / WhatsApp triggers &amp; honeypot-protected email enquiry form</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span>2 consolidated rounds of content &amp; image adjustments</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span>Guided external DNS setup onto your .co.nz domain + Google Business link</span>
-</li>
-</ul>
-</div>
-<button class="btn-primary select-plan-btn" data-plan="Early-Bird One-Page Website Setup (NZ$199 one-off)" type="button">Claim NZ$199 Early-Bird Slot →</button>
-</div>
-<div class="price-card">
-<div>
-<span class="mono" style="font-size:12px;font-weight:700;color:var(--ink-soft);text-transform:uppercase;">Post-Launch Maintenance</span>
-<h3 style="font-size:23px;font-weight:800;margin:8px 0 6px;">Zero Mandatory Retainers</h3>
-<p style="font-size:13.5px;color:var(--ink-soft);">Static edge hosting on Netlify costs $0/month. Choose how you prefer to handle future edits:</p>
-<div class="care-split">
-<div class="care-option">
-<strong>Option A: NZ$0 / mo</strong>
-<p>Self-sufficient with zero ongoing fees. Request ad-hoc text, price, or photo updates anytime at <strong>NZ$50 per request</strong>.</p>
-</div>
-<div class="care-option highlight">
-<strong>Option B: NZ$180 / yr</strong>
-<p>Annual Care Plan (~$15/mo). Covers up to <strong>4 updates per year</strong>, quarterly form tests &amp; 30-day domain renewal check.</p>
-</div>
-</div>
-<ul class="price-list">
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span><strong>Clean technical scope:</strong> Built for lead generation &amp; service clarity (excludes e-commerce checkouts, payment gateways, or user logins).</span>
-</li>
-<li>
-<svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewbox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-<span><strong>Existing booking links welcome:</strong> Direct buttons to Timely, Fresha, Calendly, or WhatsApp included at $0 extra.</span>
-</li>
-</ul>
-</div>
-<button class="btn-secondary select-plan-btn" data-plan="One-Page Setup + Annual Care Plan (NZ$199 + NZ$180/yr)" type="button">Select Setup + Annual Care Plan →</button>
-</div>
-</div>
-</div>
-</section>
-<!-- FAQ -->
-<section class="section section-alt" id="faq">
-<div class="container">
-<div class="section-head">
-<div>
-<div class="section-kicker mono">Technical &amp; Ownership FAQ</div>
-<h2 class="section-title">Straight Answers Before You Commit</h2>
-</div>
-</div>
-<div class="faq-list">
-<div class="faq-item open">
-<button aria-expanded="true" class="faq-trigger" type="button">
-<span>How does $0/month hosting work without sacrificing speed or security?</span>
-<span class="faq-icon">+</span>
-</button>
-<div class="faq-panel">
-              Traditional CMS sites rely on database servers that slow down and need monthly plugin maintenance. OnePage Local NZ builds pure static HTML/CSS deployed on Netlify’s global CDN — meaning instant load times, automatic SSL encryption, zero plugins to hack, and $0/month hosting overhead for standard business traffic.
-            </div>
-</div>
-<div class="faq-item">
-<button aria-expanded="false" class="faq-trigger" type="button">
-<span>Who owns the .co.nz domain name and will my existing business email break?</span>
-<span class="faq-icon">+</span>
-</button>
-<div class="faq-panel">
-              You own your domain 100% under your own registrar account (~NZ$35–$45/yr with Auto-Renew enabled). When connecting your website, I only configure external web records (A &amp; CNAME) and never overwrite your existing MX mail records — so your business email keeps running without interruption.
-            </div>
-</div>
-<div class="faq-item">
-<button aria-expanded="false" class="faq-trigger" type="button">
-<span>How quickly can we launch once I confirm my services and pricing?</span>
-<span class="faq-icon">+</span>
-</button>
-<div class="faq-panel">
-              Once you send through your service list, pricing guide, opening hours, and any photos you want featured, your live staging preview is typically ready within 48 to 72 hours.
-            </div>
-</div>
-<div class="faq-item">
-<button aria-expanded="false" class="faq-trigger" type="button">
-<span>Can you link my existing online booking tool (Timely, Fresha, Calendly)?</span>
-<span class="faq-icon">+</span>
-</button>
-<div class="faq-panel">
-              Yes. While this fixed-price package excludes custom shopping carts or payment gateways, prominent “Book Now” buttons linking directly to your Timely, Fresha, Calendly, or WhatsApp Business profile are included at no extra cost.
-            </div>
-</div>
-</div>
-</div>
-</section>
-<!-- CONTACT -->
-<section class="section" id="contact">
-<div class="container contact-grid">
-<div class="local-card">
-<div class="mono" style="font-size:11.5px;font-weight:700;color:var(--cyan-bright);text-transform:uppercase;margin-bottom:8px;">Direct Auckland Contact</div>
-<h3>Louis Lan — OnePage Local NZ</h3>
-<p>
-            Based in Mount Wellington, Auckland. You deal directly with the person designing, coding, and launching your page — clear communication, fast turnaround, and transparent fixed pricing.
-          </p>
-<div class="contact-methods">
-<a href="tel:+642102219932">
-<svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-<span>021 022 19932 (Call / Text / WhatsApp)</span>
-</a>
-<a href="mailto:yingpin.lan@gmail.com">
-<svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
-<span>yingpin.lan@gmail.com</span>
-</a>
-<div>
-<svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-<span style="color:var(--ink-soft);font-weight:500;">Mount Wellington, Auckland 1060, NZ</span>
-</div>
-</div>
-</div>
-<div class="form-card">
-<h3 style="font-size:20px;font-weight:800;margin-bottom:6px;">Request a Free One-Page Preview</h3>
-<p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:18px;">Share your business name and suburb below — I’ll reply within 1 working day.</p>
-<form data-netlify="true" id="contact-form" method="POST" name="contact" netlify-honeypot="bot-field">
-<input name="form-name" type="hidden" value="contact"/>
-<p class="hp-hidden">
-<label>Don’t fill this out if you’re human: <input name="bot-field"/></label>
-</p>
-<div class="form-row">
-<div class="field" style="margin-bottom:0;">
-<label for="f-name">Your Name *</label>
-<input id="f-name" name="name" placeholder="e.g. Sam Patel" required="" type="text"/>
-</div>
-<div class="field" style="margin-bottom:0;">
-<label for="f-business">Business Name &amp; Suburb *</label>
-<input id="f-business" name="business" placeholder="e.g. Apex Auto Electrical, Onehunga" required="" type="text"/>
-</div>
-</div>
-<div class="form-row">
-<div class="field" style="margin-bottom:0;">
-<label for="f-email">Email Address *</label>
-<input id="f-email" name="email" placeholder="you@business.co.nz" required="" type="email"/>
-</div>
-<div class="field" style="margin-bottom:0;">
-<label for="f-phone">Mobile / Phone</label>
-<input id="f-phone" name="phone" placeholder="021 123 4567" type="tel"/>
-</div>
-</div>
-<div class="field">
-<label for="f-package">Preferred Option</label>
-<select id="f-package" name="package">
-<option value="Early-Bird One-Page Website Setup (NZ$199 one-off)">Early-Bird One-Page Website Setup (NZ$199 one-off, std $299)</option>
-<option value="One-Page Setup + Annual Care Plan (NZ$199 + NZ$180/yr)">One-Page Setup + Annual Care Plan (NZ$199 + NZ$180/yr)</option>
-<option value="Standard One-Page Website Setup (NZ$299 one-off)">Standard One-Page Website Setup (NZ$299 one-off)</option>
-<option value="General Question">General Question</option>
-</select>
-</div>
-<div class="field">
-<label for="f-message">Services or Details to Include</label>
-<textarea id="f-message" name="message" placeholder="Briefly list your main services, or share your Facebook / Google Maps business name..." rows="3"></textarea>
-</div>
-<button class="btn-primary" style="width:100%;" type="submit">Send Preview Request →</button>
-<div class="form-status" id="form-status" role="status"></div>
-</form>
-</div>
-</div>
-</section>
-</main>
-<!-- FOOTER -->
-<footer class="site-footer">
-<div class="container footer-row">
-<div>
-<div class="footer-brand">OnePage Local NZ</div>
-<div>Engineered by Louis Lan • Mount Wellington, Auckland • 021 022 19932 • yingpin.lan@gmail.com</div>
-</div>
-<div class="mono" style="font-size:12px;">© 2026 OnePage Local NZ. All rights reserved.</div>
-</div>
-</footer>
-<!-- TESTIMONIAL EDITOR MODAL (Preview Only) -->
+          </div>
+        </article>
 
+        <!-- Card 2: Rainbow Clay Art -->
+        <article class="work-card">
+          <div class="mockup-stage">
+            <div class="browser-window">
+              <div class="browser-chrome">
+                <div class="chrome-dots"><i style="background:#ef4444"></i><i style="background:#f59e0b"></i><i style="background:#10b981"></i></div>
+                <div class="chrome-url mono">rainbowclayart.com</div>
+                <span class="live-dot" title="Live website"></span>
+              </div>
+              <div class="shot-frame">
+                <div aria-hidden="true" class="shot-backdrop">
+                  <div>
+                    <div class="backdrop-kicker mono">5.0★ Google Rated // Auckland</div>
+                    <div class="backdrop-title">Rainbow Clay Art — Mobile Workshops</div>
+                    <div class="backdrop-sub">Schools • Kids Parties • Seniors • Corporate</div>
+                  </div>
+                  <div class="backdrop-foot mono">● Loading rainbowclayart.com...</div>
+                </div>
+                <iframe class="live-iframe" loading="lazy" scrolling="no" src="https://www.rainbowclayart.com/" tabindex="-1" title="Rainbow Clay Art Live Preview"></iframe>
+                <a aria-label="Open rainbowclayart.com in a new tab" class="shot-click-shield" href="https://www.rainbowclayart.com/" rel="noopener noreferrer" target="_blank">
+                  <span class="live-pill mono">OPEN SITE ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="work-body">
+            <div>
+              <div class="work-cat mono">Mobile Workshops &amp; Events</div>
+              <h3 class="work-title">Rainbow Clay Art</h3>
+              <p class="work-desc">Fast booking guide helping schools, corporate planners, retirement villages, and parents compare group packages.</p>
+              <div class="work-features">
+                <span class="work-tag mono">Group Packages</span>
+                <span class="work-tag mono">Instant Quotes</span>
+                <span class="work-tag mono">5.0★ Proof</span>
+              </div>
+            </div>
+            <a class="work-link" href="https://www.rainbowclayart.com/" rel="noopener noreferrer" target="_blank">
+              <span>Visit rainbowclayart.com</span>
+              <span class="mono">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: The Fretboard Studio -->
+        <article class="work-card">
+          <div class="mockup-stage">
+            <div class="browser-window">
+              <div class="browser-chrome">
+                <div class="chrome-dots"><i style="background:#ef4444"></i><i style="background:#f59e0b"></i><i style="background:#10b981"></i></div>
+                <div class="chrome-url mono">thefretboardstudio.co.nz</div>
+                <span class="live-dot" title="Live website"></span>
+              </div>
+              <div class="shot-frame">
+                <div aria-hidden="true" class="shot-backdrop">
+                  <div>
+                    <div class="backdrop-kicker mono">Mt Wellington // .co.nz Domain</div>
+                    <div class="backdrop-title">The Fretboard Studio — Guitar &amp; Setups</div>
+                    <div class="backdrop-sub">80+ Learners • Lesson &amp; Repair Rates</div>
+                  </div>
+                  <div class="backdrop-foot mono">● Loading thefretboardstudio.co.nz...</div>
+                </div>
+                <iframe class="live-iframe" loading="lazy" scrolling="no" src="https://www.thefretboardstudio.co.nz/" tabindex="-1" title="The Fretboard Studio Live Preview"></iframe>
+                <a aria-label="Open thefretboardstudio.co.nz in a new tab" class="shot-click-shield" href="https://www.thefretboardstudio.co.nz/" rel="noopener noreferrer" target="_blank">
+                  <span class="live-pill mono">OPEN SITE ↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="work-body">
+            <div>
+              <div class="work-cat mono">Local Studio &amp; Repairs</div>
+              <h3 class="work-title">The Fretboard Studio</h3>
+              <p class="work-desc">Custom .co.nz studio site showcasing transparent lesson &amp; guitar setup rates, workshop photos, and one-tap WhatsApp contact.</p>
+              <div class="work-features">
+                <span class="work-tag mono">.co.nz Domain</span>
+                <span class="work-tag mono">Upfront Price List</span>
+                <span class="work-tag mono">One-Tap WhatsApp</span>
+              </div>
+            </div>
+            <a class="work-link" href="https://www.thefretboardstudio.co.nz/" rel="noopener noreferrer" target="_blank">
+              <span>Visit thefretboardstudio.co.nz</span>
+              <span class="mono">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT FEEDBACK (Streamlined without repetitive bullets) -->
+  <section class="section section-alt" id="testimonial">
+    <div class="container">
+      <div class="spotlight-box">
+        <div>
+          <span class="spotlight-badge mono">Verified Auckland Client</span>
+          <div aria-label="5 out of 5 stars" class="stars-row">★★★★★</div>
+          <blockquote class="quote-display">
+            “Having all my coaching packages, clear pricing tiers, and client results laid out on one fast website has saved me hours of back-and-forth messaging with new enquiries. My online visibility has stepped up noticeably, and prospective clients now get in touch already knowing which program fits their goals.”
+          </blockquote>
+          <div class="author-meta">
+            <strong>Deepak Kalra</strong>
+            <span>Personal Trainer at CityFitness • Relentless Training Team (<a href="https://www.deepakkalraa.com/" rel="noopener noreferrer" style="color:var(--cyan-bright);" target="_blank">deepakkalraa.com</a>)</span>
+          </div>
+        </div>
+        <div class="spotlight-metrics">
+          <div class="metric-item">
+            <strong>48–72 Hour Turnaround</strong>
+            <span>From confirmed details to live preview</span>
+          </div>
+          <div class="metric-item">
+            <strong>$0 / Month Hosting</strong>
+            <span>Zero ongoing platform lock-in</span>
+          </div>
+          <div class="metric-item">
+            <strong>Pre-Qualified Leads</strong>
+            <span>Enquiries arrive knowing rates &amp; options</span>
+          </div>
+          <a class="spotlight-link mono" href="https://www.deepakkalraa.com/" rel="noopener noreferrer" target="_blank">
+            Inspect Live Client Site ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING & SIMPLE 3-STEP WORKFLOW -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker mono">Simple Process &amp; Fixed Rates</div>
+          <h2 class="section-title">Pay Once. Own Your Website Outright.</h2>
+          <p class="section-sub">Straightforward NZD pricing for local service businesses. Not GST registered (no extra 15% added).</p>
+        </div>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num mono">STEP 01</span>
+          <h3>Free Live Preview</h3>
+          <p>See a tailored one-page draft built around your services and Auckland suburbs before paying a cent.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num mono">STEP 02</span>
+          <h3>Refine &amp; Approve</h3>
+          <p>Use up to 2 included revision rounds to fine-tune your prices, photos, and wording.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num mono">STEP 03</span>
+          <h3>Connect &amp; Launch</h3>
+          <p>We point your .co.nz domain (~$35–$45/yr) safely to your new site without interrupting your existing email.</p>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card featured">
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;">
+              <span class="mono" style="font-size:12px;font-weight:700;color:var(--cyan-bright);text-transform:uppercase;">Complete One-Page Setup</span>
+              <span class="badge-slot mono">SAVE NZ$100 • FIRST 3 SLOTS</span>
+            </div>
+            <div class="price-callout">NZ$199 <span class="price-strike">NZ$299</span> <span style="font-size:14px;font-weight:500;color:var(--ink-soft);">one-off</span></div>
+            <p style="font-size:13.5px;color:var(--ink-soft);margin-top:8px;">Introductory rate for our next 3 Auckland launches (standard NZ$299 one-off).</p>
+            <ul class="price-list">
+              <li>
+                <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Mobile, tablet &amp; desktop responsive one-page website</span>
+              </li>
+              <li>
+                <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Service list, transparent price guide, hours &amp; Google review highlights</span>
+              </li>
+              <li>
+                <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Tap-to-call / WhatsApp buttons &amp; direct email enquiry form</span>
+              </li>
+              <li>
+                <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>2 revision rounds + safe .co.nz domain &amp; Google Business connection</span>
+              </li>
+            </ul>
+          </div>
+          <button class="btn-primary select-plan-btn" data-plan="Early-Bird One-Page Website Setup (NZ$199 one-off)" type="button">Claim NZ$199 Early-Bird Slot →</button>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <span class="mono" style="font-size:12px;font-weight:700;color:var(--ink-soft);text-transform:uppercase;">After Launch</span>
+            <h3 style="font-size:23px;font-weight:800;margin:8px 0 6px;">Zero Mandatory Monthly Fees</h3>
+            <p style="font-size:13.5px;color:var(--ink-soft);">Standard hosting is $0/month. Pick how you want to handle future price or photo edits:</p>
+            <div class="care-split">
+              <div class="care-option">
+                <strong>Pay-As-You-Go: $0/mo</strong>
+                <p>No ongoing charges. Request text, price, or photo updates anytime at <strong>NZ$50 per update</strong>.</p>
+              </div>
+              <div class="care-option highlight">
+                <strong>Annual Care: NZ$180/yr</strong>
+                <p>Includes up to <strong>4 updates per year</strong>, quarterly form checks &amp; domain renewal reminders.</p>
+              </div>
+            </div>
+            <ul class="price-list">
+              <li>
+                <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Direct “Book Now” links to Timely, Fresha, Calendly, or WhatsApp included free.</span>
+              </li>
+            </ul>
+          </div>
+          <button class="btn-secondary select-plan-btn" data-plan="One-Page Setup + Annual Care Plan (NZ$199 + NZ$180/yr)" type="button">Select Setup + Annual Care →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker mono">Common Questions</div>
+          <h2 class="section-title">Straight Answers Before You Commit</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button aria-expanded="true" class="faq-trigger" type="button">
+            <span>How is hosting $0/month without sacrificing speed or security?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">
+            Heavy website builders charge monthly fees because they run slow databases and plugins. We build clean, standalone web pages hosted on Netlify’s global network — giving you instant mobile loading, free SSL security, nothing to hack, and $0/month hosting costs.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false" class="faq-trigger" type="button">
+            <span>Who owns my .co.nz domain and will my business email keep working?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">
+            You own your domain 100% under your own account (~NZ$35–$45/yr). When launching your site, I only point the website address and never touch your email settings — so your existing business email keeps working without interruption.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false" class="faq-trigger" type="button">
+            <span>How fast can my website go live?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">
+            Once you share your service list, pricing guide, hours, and photos, your live preview is ready to check on your phone within 48 to 72 hours.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false" class="faq-trigger" type="button">
+            <span>What is included vs. excluded in the fixed one-off price?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">
+            Everything needed to showcase services and capture enquiries is included — plus free buttons linking to Timely, Fresha, Calendly, or WhatsApp. Online shopping carts, payment gateways, and member logins are excluded to keep your site fast and maintenance-free.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT (Uses logo1.png inside local contact card) -->
+  <section class="section" id="contact">
+    <div class="container contact-grid">
+      <div class="local-card">
+        <img alt="OnePage Local NZ" class="brand-banner-logo" src="logo1.png"/>
+        <h3>Deal Directly with Louis Lan</h3>
+        <p>
+          Based in Mount Wellington, Auckland. No salespeople or offshore handoffs — clear local communication, fast turnaround, and fixed pricing.
+        </p>
+        <div class="contact-methods">
+          <a href="tel:+642102219932">
+            <svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span>021 022 19932 (Call / Text / WhatsApp)</span>
+          </a>
+          <a href="mailto:yingpin.lan@gmail.com">
+            <svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+            <span>yingpin.lan@gmail.com</span>
+          </a>
+          <div>
+            <svg class="contact-icon" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            <span style="color:var(--ink-soft);font-weight:500;">Mount Wellington, Auckland 1060, NZ</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3 style="font-size:20px;font-weight:800;margin-bottom:6px;">Request a Free One-Page Preview</h3>
+        <p style="font-size:13.5px;color:var(--ink-soft);margin-bottom:18px;">Share your business name and suburb below — I’ll reply within 1 working day.</p>
+        <form data-netlify="true" id="contact-form" method="POST" name="contact" netlify-honeypot="bot-field">
+          <input name="form-name" type="hidden" value="contact"/>
+          <p class="hp-hidden">
+            <label>Don’t fill this out if you’re human: <input name="bot-field"/></label>
+          </p>
+          <div class="form-row">
+            <div class="field" style="margin-bottom:0;">
+              <label for="f-name">Your Name *</label>
+              <input id="f-name" name="name" placeholder="e.g. Sam Patel" required="" type="text"/>
+            </div>
+            <div class="field" style="margin-bottom:0;">
+              <label for="f-business">Business Name &amp; Suburb *</label>
+              <input id="f-business" name="business" placeholder="e.g. Apex Auto Electrical, Onehunga" required="" type="text"/>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field" style="margin-bottom:0;">
+              <label for="f-email">Email Address *</label>
+              <input id="f-email" name="email" placeholder="you@business.co.nz" required="" type="email"/>
+            </div>
+            <div class="field" style="margin-bottom:0;">
+              <label for="f-phone">Mobile / Phone</label>
+              <input id="f-phone" name="phone" placeholder="021 123 4567" type="tel"/>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-package">Preferred Option</label>
+            <select id="f-package" name="package">
+              <option value="Early-Bird One-Page Website Setup (NZ$199 one-off)">Early-Bird One-Page Website Setup (NZ$199 one-off, std $299)</option>
+              <option value="One-Page Setup + Annual Care Plan (NZ$199 + NZ$180/yr)">One-Page Setup + Annual Care Plan (NZ$199 + NZ$180/yr)</option>
+              <option value="Standard One-Page Website Setup (NZ$299 one-off)">Standard One-Page Website Setup (NZ$299 one-off)</option>
+              <option value="General Question">General Question</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-message">Main Services or Facebook / Google Maps Link</label>
+            <textarea id="f-message" name="message" placeholder="Briefly list your main services, or share your Facebook / Google Maps business name..." rows="3"></textarea>
+          </div>
+          <button class="btn-primary" style="width:100%;" type="submit">Send Free Preview Request →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER (Uses logo1.png) -->
+<footer class="site-footer">
+  <div class="container footer-row">
+    <div class="footer-left">
+      <img alt="OnePage Local NZ" class="footer-logo" src="logo1.png"/>
+      <div>Built by Louis Lan • Mount Wellington, Auckland • 021 022 19932 • yingpin.lan@gmail.com</div>
+    </div>
+    <div class="mono" style="font-size:12px;">© 2026 OnePage Local NZ. All rights reserved.</div>
+  </div>
+</footer>
 
 <script>
-    (function () {
-      var portfolioGrid = document.getElementById("portfolio-grid");
+  (function () {
+    var portfolioGrid = document.getElementById("portfolio-grid");
 
-      function showToast(msg) {
-        var toast = document.getElementById("toast");
-        if (!toast) return;
-        toast.textContent = msg;
-        toast.classList.add("show");
-        setTimeout(function () {
-          toast.classList.remove("show");
-        }, 3200);
-      }
-
-      // Dynamically scale locked top-fold iframes to match Desktop (1280x800) or Mobile (390x620) viewport
-      function syncIframeScales() {
-        var isMobileMode = portfolioGrid && portfolioGrid.classList.contains("mobile-mode");
-        var virtualW = isMobileMode ? 390 : 1280;
-        var virtualH = isMobileMode ? 620 : 800;
-        var frames = document.querySelectorAll(".shot-frame");
-        for (var i = 0; i < frames.length; i++) {
-          var frame = frames[i];
-          var actualW = frame.clientWidth || 320;
-          var scale = actualW / virtualW;
-          var ifr = frame.querySelector(".live-iframe");
-          if (ifr) {
-            ifr.style.width = virtualW + "px";
-            ifr.style.height = virtualH + "px";
-            ifr.style.transform = "scale(" + scale.toFixed(5) + ")";
-          }
+    function syncIframeScales() {
+      var isMobileMode = portfolioGrid && portfolioGrid.classList.contains("mobile-mode");
+      var virtualW = isMobileMode ? 390 : 1280;
+      var virtualH = isMobileMode ? 620 : 800;
+      var frames = document.querySelectorAll(".shot-frame");
+      for (var i = 0; i < frames.length; i++) {
+        var frame = frames[i];
+        var actualW = frame.clientWidth || 320;
+        var scale = actualW / virtualW;
+        var ifr = frame.querySelector(".live-iframe");
+        if (ifr) {
+          ifr.style.width = virtualW + "px";
+          ifr.style.height = virtualH + "px";
+          ifr.style.transform = "scale(" + scale.toFixed(5) + ")";
         }
       }
+    }
 
-      // Desktop / Mobile viewport toggle
-      var viewBtns = document.querySelectorAll(".view-btn");
-      for (var j = 0; j < viewBtns.length; j++) {
-        viewBtns[j].addEventListener("click", function () {
-          var mode = this.getAttribute("data-view");
-          for (var k = 0; k < viewBtns.length; k++) {
-            viewBtns[k].classList.toggle("active", viewBtns[k] === this);
-          }
-          if (portfolioGrid) {
-            portfolioGrid.classList.toggle("mobile-mode", mode === "mobile");
-          }
-          // Recompute scale immediately and after width transition settles
-          syncIframeScales();
-          setTimeout(syncIframeScales, 240);
-        });
-      }
-
-      window.addEventListener("resize", syncIframeScales);
-      if (typeof ResizeObserver !== "undefined") {
-        var ro = new ResizeObserver(function () {
-          syncIframeScales();
-        });
-        var allFrames = document.querySelectorAll(".shot-frame");
-        for (var r = 0; r < allFrames.length; r++) {
-          ro.observe(allFrames[r]);
+    var viewBtns = document.querySelectorAll(".view-btn");
+    for (var j = 0; j < viewBtns.length; j++) {
+      viewBtns[j].addEventListener("click", function () {
+        var mode = this.getAttribute("data-view");
+        for (var k = 0; k < viewBtns.length; k++) {
+          viewBtns[k].classList.toggle("active", viewBtns[k] === this);
         }
-      }
-      syncIframeScales();
+        if (portfolioGrid) {
+          portfolioGrid.classList.toggle("mobile-mode", mode === "mobile");
+        }
+        syncIframeScales();
+        setTimeout(syncIframeScales, 240);
+      });
+    }
 
-      // Pricing selector scroll & pre-select
-      var planBtns = document.querySelectorAll(".select-plan-btn");
-      var pkgSelect = document.getElementById("f-package");
-      var contactSection = document.getElementById("contact");
-      for (var p = 0; p < planBtns.length; p++) {
-        planBtns[p].addEventListener("click", function () {
-          var planVal = this.getAttribute("data-plan");
-          if (pkgSelect && planVal) {
-            pkgSelect.value = planVal;
-          }
-          if (contactSection) {
-            contactSection.scrollIntoView({ behavior: "smooth" });
-          }
-        });
+    window.addEventListener("resize", syncIframeScales);
+    if (typeof ResizeObserver !== "undefined") {
+      var ro = new ResizeObserver(syncIframeScales);
+      var allFrames = document.querySelectorAll(".shot-frame");
+      for (var r = 0; r < allFrames.length; r++) {
+        ro.observe(allFrames[r]);
       }
+    }
+    syncIframeScales();
 
-      // FAQ accordion
-      var faqTriggers = document.querySelectorAll(".faq-trigger");
-      for (var q = 0; q < faqTriggers.length; q++) {
-        faqTriggers[q].addEventListener("click", function () {
-          var item = this.parentElement;
-          var isOpen = item.classList.contains("open");
-          item.classList.toggle("open", !isOpen);
-          this.setAttribute("aria-expanded", !isOpen ? "true" : "false");
-        });
-      }
+    var planBtns = document.querySelectorAll(".select-plan-btn");
+    var pkgSelect = document.getElementById("f-package");
+    var contactSection = document.getElementById("contact");
+    for (var p = 0; p < planBtns.length; p++) {
+      planBtns[p].addEventListener("click", function () {
+        var planVal = this.getAttribute("data-plan");
+        if (pkgSelect && planVal) {
+          pkgSelect.value = planVal;
+        }
+        if (contactSection) {
+          contactSection.scrollIntoView({ behavior: "smooth" });
+        }
+      });
+    }
 
-      // Preview bar show/hide
-      var ownerBar = document.getElementById("owner-bar");
-      var btnHideBar = document.getElementById("btn-hide-bar");
-      var btnShowBar = document.getElementById("btn-show-bar");
-      if (btnHideBar && ownerBar && btnShowBar) {
-        btnHideBar.addEventListener("click", function () {
-          ownerBar.classList.add("is-hidden");
-          btnShowBar.classList.add("is-visible");
-        });
-        btnShowBar.addEventListener("click", function () {
-          ownerBar.classList.remove("is-hidden");
-          btnShowBar.classList.remove("is-visible");
-        });
-      }
-
-      // Testimonial quote editor modal
-      var quoteModal = document.getElementById("quote-modal");
-      var quoteBox = document.getElementById("testimonial-quote-box");
-      var quoteTextarea = document.getElementById("quote-textarea");
-      var btnOpenModal = document.getElementById("btn-open-quote-modal");
-      var btnInlineQuote = document.getElementById("btn-inline-edit-quote");
-      var btnCancelQuote = document.getElementById("btn-cancel-quote");
-      var btnSaveQuote = document.getElementById("btn-save-quote");
-
-      function openQuoteModal() {
-        if (!quoteModal || !quoteTextarea || !quoteBox) return;
-        quoteTextarea.value = quoteBox.textContent.trim().replace(/^["“]|["”]$/g, "");
-        quoteModal.classList.add("open");
-      }
-
-      if (btnOpenModal) btnOpenModal.addEventListener("click", openQuoteModal);
-      if (btnInlineQuote) btnInlineQuote.addEventListener("click", openQuoteModal);
-      if (btnCancelQuote && quoteModal) {
-        btnCancelQuote.addEventListener("click", function () {
-          quoteModal.classList.remove("open");
-        });
-      }
-      if (btnSaveQuote && quoteModal && quoteTextarea && quoteBox) {
-        btnSaveQuote.addEventListener("click", function () {
-          var val = quoteTextarea.value.trim();
-          if (val) {
-            quoteBox.textContent = "\u201C" + val + "\u201D";
-            showToast("Updated testimonial quote!");
-          }
-          quoteModal.classList.remove("open");
-        });
-      }
-
-      // Contact form handler (Preview confirmation inside preview; native Netlify POST once exported)
-      var contactForm = document.getElementById("contact-form");
-      var formStatus = document.getElementById("form-status");
-      if (contactForm) {
-        contactForm.addEventListener("submit", function (e) {
-          if (contactForm.getAttribute("data-preview-intercept") === "true") {
-            e.preventDefault();
-            var bName = document.getElementById("f-business").value || "your business";
-            if (formStatus) {
-              formStatus.textContent = "Preview Mode: Once deployed on Netlify, enquiries for " + bName + " go directly to yingpin.lan@gmail.com.";
-              formStatus.classList.add("visible");
-            }
-          }
-        });
-      }
-
-      // Export Clean Production index.html (strips preview bar, preserves live scaled iframe logic & Netlify form)
-      var btnExport = document.getElementById("btn-export-html");
-      if (btnExport) {
-        btnExport.addEventListener("click", function () {
-          var clone = document.documentElement.cloneNode(true);
-          var previewNodes = clone.querySelectorAll("[data-preview-only='true']");
-          for (var m = 0; m < previewNodes.length; m++) {
-            previewNodes[m].remove();
-          }
-          var clonedForm = clone.querySelector("#contact-form");
-          if (clonedForm) {
-            clonedForm.removeAttribute("data-preview-intercept");
-          }
-          var clonedStatus = clone.querySelector("#form-status");
-          if (clonedStatus) {
-            clonedStatus.classList.remove("visible");
-            clonedStatus.textContent = "";
-          }
-          var htmlOutput = "<!DOCTYPE html>\n" + clone.outerHTML;
-          var blob = new Blob([htmlOutput], { type: "text/html;charset=utf-8" });
-          var url = URL.createObjectURL(blob);
-          var a = document.createElement("a");
-          a.href = url;
-          a.download = "index.html";
-          document.body.appendChild(a);
-          a.click();
-          document.body.removeChild(a);
-          setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
-          showToast("Downloaded clean index.html ready for GitHub / Netlify!");
-        });
-      }
-    })();
-  </script>
+    var faqTriggers = document.querySelectorAll(".faq-trigger");
+    for (var q = 0; q < faqTriggers.length; q++) {
+      faqTriggers[q].addEventListener("click", function () {
+        var item = this.parentElement;
+        var isOpen = item.classList.contains("open");
+        item.classList.toggle("open", !isOpen);
+        this.setAttribute("aria-expanded", !isOpen ? "true" : "false");
+      });
+    }
+  })();
+</script>
 </body>
 </html>
