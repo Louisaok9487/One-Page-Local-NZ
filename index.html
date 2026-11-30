@@ -5,11 +5,75 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
   <title>OnePage Local NZ | Fast One-Page Websites for Auckland Businesses</title>
   <meta content="Fast, mobile-ready one-page websites built for Auckland local businesses, coaches, and tradies. Fixed one-off NZD pricing with $0 monthly hosting fees." name="description"/>
-  <link rel="icon" type="image/png" href="logo2.png"/>
-  <link rel="apple-touch-icon" href="logo2.png"/>
+  <link rel="canonical" href="https://onepagelocalnz.netlify.app/"/>
+  <link rel="icon" type="image/png" href="https://onepagelocalnz.netlify.app/logo2.png"/>
+  <link rel="apple-touch-icon" href="https://onepagelocalnz.netlify.app/logo2.png"/>
   <link href="https://fonts.googleapis.com" rel="preconnect"/>
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "OnePage Local NZ",
+    "description": "Fast, mobile-ready one-page websites built for Auckland local businesses, solo studios, and tradies with fixed one-off NZD pricing and $0 monthly hosting fees.",
+    "url": "https://onepagelocalnz.netlify.app/",
+    "telephone": "+642102219932",
+    "email": "yingpin.lan@gmail.com",
+    "priceRange": "NZ$199 - NZ$398",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Mount Wellington",
+      "addressRegion": "Auckland",
+      "postalCode": "1060",
+      "addressCountry": "NZ"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Auckland" },
+      { "@type": "Country", "name": "New Zealand" }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is hosting $0/month without sacrificing speed or security?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Heavy website builders charge monthly fees because they run slow databases and plugins. We build clean, standalone web pages hosted on Netlify's global network, giving you instant mobile loading, free SSL security, nothing to hack, and $0/month hosting costs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who owns my .co.nz domain and will my business email keep working?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You own your domain 100% under your own account (~NZ$35 to $45/yr), or you can launch on a clean free web link for $0/yr. When connecting your domain, I only point the website address and never touch your email settings, so your existing business email keeps working without interruption."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does the optional +NZ$99 Google & AI Search Boost add?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Your base NZ$199 website is already fast, mobile-ready, and ready to link straight onto Google Maps, Instagram, or Facebook. Adding the one-off +NZ$99 Google & AI Search Boost wires in custom LocalBusiness and FAQPage JSON-LD schema markup, an on-page Auckland suburb FAQ block, a sitemap, and direct Google Search Console indexing submission so local customers find you faster on Google and AI search."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How fast can my website go live?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Once you share your service list, pricing guide, hours, and photos, your live preview is ready to check on your phone within 48 to 72 hours."
+        }
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #070b14;
@@ -726,6 +790,102 @@
     .care-option strong { display: block; font-size: 14.5px; color: #ffffff; margin-bottom: 4px; }
     .care-option p { font-size: 12.5px; color: var(--ink-soft); }
 
+    /* Optional Search Boost Upgrade Banner */
+    .addon-banner {
+      margin-top: 24px;
+      background: linear-gradient(135deg, rgba(17, 26, 46, 0.96) 0%, rgba(22, 34, 59, 0.92) 100%);
+      border: 1px solid rgba(52, 211, 153, 0.38);
+      border-radius: 18px;
+      padding: 24px 26px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 22px;
+      align-items: center;
+    }
+    .addon-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+    .addon-badge {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(52, 211, 153, 0.42);
+      color: #34d399;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .addon-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: #ffffff;
+      letter-spacing: -0.015em;
+    }
+    .addon-price {
+      color: #34d399;
+      font-weight: 800;
+    }
+    .addon-desc {
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      margin-bottom: 14px;
+      max-width: 780px;
+    }
+    .addon-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+    .addon-item {
+      background: rgba(7, 11, 20, 0.58);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 11px 13px;
+      font-size: 12.5px;
+      color: #cbd5e1;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .addon-item strong {
+      color: #ffffff;
+      display: block;
+      margin-bottom: 2px;
+      font-size: 13px;
+    }
+    .addon-cta-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    .btn-emerald {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.16);
+      color: #6ee7b7;
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .btn-emerald:hover {
+      background: var(--emerald);
+      color: #020617;
+      border-color: var(--emerald);
+    }
+
     /* FAQ */
     .faq-list {
       display: grid;
@@ -879,9 +1039,11 @@
 
     /* Mobile Responsive */
     @media (max-width: 900px) {
-      .hero-grid, .portfolio-grid, .spotlight-box, .pricing-grid, .steps-grid, .contact-grid {
+      .hero-grid, .portfolio-grid, .spotlight-box, .pricing-grid, .steps-grid, .contact-grid, .addon-banner, .addon-grid {
         grid-template-columns: 1fr;
       }
+      .addon-cta-col { align-items: stretch; }
+      .btn-emerald { width: 100%; }
       .nav-links { display: none; }
       .form-row, .care-split { grid-template-columns: 1fr; }
       .hero { padding: 44px 0; }
@@ -904,7 +1066,7 @@
 <header class="site-header">
   <div class="container nav-row">
     <a class="logo-wrap" href="#top">
-      <img alt="OnePage Local NZ" class="logo-icon" src="logo2.png"/>
+      <img alt="OnePage Local NZ" class="logo-icon" src="https://onepagelocalnz.netlify.app/logo2.png"/>
       <span>OnePage Local NZ</span>
     </a>
     <nav aria-label="Primary" class="nav-links">
@@ -1192,7 +1354,7 @@
         <div class="step-card">
           <span class="step-num mono">STEP 03</span>
           <h3>Connect &amp; Launch</h3>
-          <p>We point your .co.nz domain (~$35–$45/yr) safely to your new site without interrupting your existing email.</p>
+          <p>Point your own .co.nz domain (~$35–$45/yr) safely without touching email, or launch on a clean free web link ($0/yr).</p>
         </div>
       </div>
 
@@ -1245,11 +1407,51 @@
             <ul class="price-list">
               <li>
                 <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                <span>Direct “Book Now” links to Timely, Fresha, Calendly, or WhatsApp included free.</span>
+                <span>Direct “Book Now” links to Timely, Fresha, Setmore, Calendly, or WhatsApp included free.</span>
               </li>
             </ul>
           </div>
           <button class="btn-secondary select-plan-btn" data-plan="One-Page Setup + Annual Care Plan (NZ$199 + NZ$180/yr)" type="button">Select Setup + Annual Care →</button>
+        </div>
+      </div>
+
+      <!-- OPTIONAL ONE-OFF SEARCH UPGRADE -->
+      <div class="addon-banner">
+        <div>
+          <div class="addon-top">
+            <span class="addon-badge mono">Optional One-Off Upgrade • $0/mo Ongoing</span>
+            <h3 class="addon-title">Google &amp; AI Search Boost <span class="addon-price">+NZ$99</span> <span style="font-size:13.5px;font-weight:500;color:var(--ink-soft);">one-off</span></h3>
+          </div>
+          <p class="addon-desc">
+            Want local customers to discover your services faster on Google and AI assistants (ChatGPT &amp; Google AI Overviews)? Add structured search engineering at launch:
+          </p>
+          <div class="addon-grid">
+            <div class="addon-item">
+              <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-top:2px;" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <div>
+                <strong>LocalBusiness &amp; FAQ Schema</strong>
+                <span>Custom JSON-LD code so Google &amp; AI read your services, rates &amp; hours.</span>
+              </div>
+            </div>
+            <div class="addon-item">
+              <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-top:2px;" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <div>
+                <strong>Auckland Suburb Tuning</strong>
+                <span>Suburb-focused headings, meta descriptions &amp; an on-page Local FAQ block.</span>
+              </div>
+            </div>
+            <div class="addon-item">
+              <svg class="icon-check" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-top:2px;" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <div>
+                <strong>Search Console Indexing</strong>
+                <span>Sitemap setup &amp; direct Google indexing submission for faster discovery.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="addon-cta-col">
+          <div class="mono" style="font-size:11.5px;color:var(--ink-soft);">Early-Bird Bundle: <strong style="color:#ffffff;">NZ$298 one-off</strong></div>
+          <button class="btn-emerald select-plan-btn" data-plan="Early-Bird Setup + Google &amp; AI Search Boost (NZ$298 one-off)" type="button">Add Search Boost (+NZ$99) →</button>
         </div>
       </div>
     </div>
@@ -1280,7 +1482,16 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-panel">
-            You own your domain 100% under your own account (~NZ$35–$45/yr). When launching your site, I only point the website address and never touch your email settings — so your existing business email keeps working without interruption.
+            You own your domain 100% under your own account (~NZ$35–$45/yr), or you can launch on a clean free web link for $0/yr. When connecting your domain, I only point the website address and never touch your email settings — so your existing business email keeps working without interruption.
+          </div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false" class="faq-trigger" type="button">
+            <span>What does the optional +NZ$99 Google &amp; AI Search Boost add?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-panel">
+            Your base NZ$199 website is already fast, mobile-ready, and ready to link straight onto Google Maps, Instagram, or Facebook. Adding the one-off +NZ$99 Search Boost wires in custom LocalBusiness and FAQ schema code, an Auckland suburb-tuned FAQ section, a XML sitemap, and direct Google Search Console indexing submission so new customers searching Google or AI assistants discover your business much faster.
           </div>
         </div>
         <div class="faq-item">
@@ -1298,7 +1509,7 @@
             <span class="faq-icon">+</span>
           </button>
           <div class="faq-panel">
-            Everything needed to showcase services and capture enquiries is included — plus free buttons linking to Timely, Fresha, Calendly, or WhatsApp. Online shopping carts, payment gateways, and member logins are excluded to keep your site fast and maintenance-free.
+            Everything needed to showcase services and capture enquiries is included — plus free buttons linking to Timely, Fresha, Setmore, Calendly, or WhatsApp. Online shopping carts, payment gateways, and member logins are excluded to keep your site fast and maintenance-free.
           </div>
         </div>
       </div>
@@ -1309,7 +1520,7 @@
   <section class="section" id="contact">
     <div class="container contact-grid">
       <div class="local-card">
-        <img alt="OnePage Local NZ" class="brand-banner-logo" src="logo1.png"/>
+        <img alt="OnePage Local NZ" class="brand-banner-logo" src="https://onepagelocalnz.netlify.app/logo1.png"/>
         <h3>Deal Directly with Louis Lan</h3>
         <p>
           Based in Mount Wellington, Auckland. No salespeople or offshore handoffs — clear local communication, fast turnaround, and fixed pricing.
@@ -1362,7 +1573,9 @@
             <label for="f-package">Preferred Option</label>
             <select id="f-package" name="package">
               <option value="Early-Bird One-Page Website Setup (NZ$199 one-off)">Early-Bird One-Page Website Setup (NZ$199 one-off, std $299)</option>
+              <option value="Early-Bird Setup + Google &amp; AI Search Boost (NZ$298 one-off)">Early-Bird Setup + Google &amp; AI Search Boost (NZ$298 one-off)</option>
               <option value="One-Page Setup + Annual Care Plan (NZ$199 + NZ$180/yr)">One-Page Setup + Annual Care Plan (NZ$199 + NZ$180/yr)</option>
+              <option value="Setup + Search Boost + Annual Care (NZ$298 + NZ$180/yr)">Setup + Search Boost + Annual Care (NZ$298 + NZ$180/yr)</option>
               <option value="Standard One-Page Website Setup (NZ$299 one-off)">Standard One-Page Website Setup (NZ$299 one-off)</option>
               <option value="General Question">General Question</option>
             </select>
@@ -1382,7 +1595,7 @@
 <footer class="site-footer">
   <div class="container footer-row">
     <div class="footer-left">
-      <img alt="OnePage Local NZ" class="footer-logo" src="logo1.png"/>
+      <img alt="OnePage Local NZ" class="footer-logo" src="https://onepagelocalnz.netlify.app/logo1.png"/>
       <div>Built by Louis Lan • Mount Wellington, Auckland • 021 022 19932 • yingpin.lan@gmail.com</div>
     </div>
     <div class="mono" style="font-size:12px;">© 2026 OnePage Local NZ. All rights reserved.</div>
